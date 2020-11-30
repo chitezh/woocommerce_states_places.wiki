@@ -1,11 +1,11 @@
-Since version 1.3 **States, Cities, and Places for WooCommerce** introduced filter hooks for the States and Places for all the countries.
+**States, Cities, and Places for WooCommerce** introduced two filter hooks for handling the States and Places in all the available countries.
 
 ## Available filter hooks
 
-Each country has two filters that allow handling both the list of States and Places:
+You can use two filter hooks that allows you handling both the list of States and Places:
 
-* `scpwoo_custom_states_xx`: It allows you to manipulate the States of a given country. The `xx` at the end must be replaced by the two-letter country code in lower case.
-* `scpwoo_custom_places_xx`: It allows you to manipulate the Places of a given country. The `xx` at the end must be replaced by the two-letter country code in lower case.
+* `scpwoo_custom_states_xx`: It allows you to handle the States of a given country. The `xx` at the end must be replaced by the two-letter country code in lower case.
+* `scpwoo_custom_places_xx`: It allows you to handle the Places of a given country. The `xx` at the end must be replaced by the two-letter country code in lower case.
 
 **Note**: "States" is the generic name equivalent to first-level administrative divisions likes States, Provinces, Regions, Departments or whatever this subdivision is called in your country. In the same way, "Places" is the generic name equivalent to second-level administrative divisions likes Cities, Municipalities, Districts, Communes or whatever this subdivision is called in your country.
 
