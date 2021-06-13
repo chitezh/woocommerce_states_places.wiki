@@ -23,7 +23,7 @@ You can disable country specific states by using the `unset()` function and pass
 
 The following code snippet shows an example about how to use the filter hook to disable specific states:
 
-```
+```php
 /**
  * Disable specific States of Venezuela
  */
@@ -52,7 +52,7 @@ In the second case, you have to pass the key of the existing state you want to o
 
 The following code snippet shows an example about how to use the filter hook to add custom states and overwrite the name of an existing one:
 
-```
+```php
 /**
  * Adding custom States to Venezuela
  * or overwriting the name of an existing one
@@ -86,7 +86,7 @@ To start with a blank slate, you have to omit the variable of the return functio
 
 The following code snippet shows an example about how to use the filter hook to add new states from scratch:
 
-```
+```php
 /**
  * My custom States of Venezuela
  */
