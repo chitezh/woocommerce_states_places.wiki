@@ -18,7 +18,7 @@ If you want to add a new country that is not yet in the list of [Supported Count
 1. Go to the [`states/`](https://github.com/chitezh/woocommerce_states_places/tree/master/trunk/states) directory and open the file you just move from [`template/states/`](https://github.com/chitezh/woocommerce_states_places/tree/master/templates/states) with your favourite code editor.
 2. Find the `$states['XX']` (line 19) and replace `'XX'` with your country code.
 3. Some countries like Denmark or Belgium do not use the state field. If your country doesn't use it either, leave the array empty to disable the State field:
-```
+```php
 // Disable the State field
 $states['DK'] = array();
 ```
@@ -29,7 +29,7 @@ Otherwise, if the state field is used in your country, start adding your Country
 
 Your code should look like this:
 
-```
+```php
 $states['VE'] = array(
   'AM' => 'Amazonas',
   'AN' => 'Anzoátegui',
@@ -58,7 +58,7 @@ Note: "States" is the generic name equivalent to first-level administrative divi
 
 Your code should look like this:
 
-```
+```php
 $places['VE'] = array(
   'AM' => array(
     'Alto Orinoco (La Esmeralda)',
